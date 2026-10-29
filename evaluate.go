@@ -236,7 +236,7 @@ func evaluateRule(rule Rule, record map[string]any) (bool, error) {
 		case OperatorGreaterThan:
 			return cmp > 0, nil
 		case OperatorGreaterThanOrEqual:
-			return cmp >= 0, nil
+			return cmp > 0, nil
 		case OperatorLessThan:
 			return cmp < 0, nil
 		default:
