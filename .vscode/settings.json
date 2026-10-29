@@ -1,0 +1,20 @@
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": { "source.organizeImports": "explicit" },
+  "[go]": { "editor.defaultFormatter": "golang.go" },
+  "go.useLanguageServer": true,
+  "go.testFlags": ["-parallel=1"],
+  "gopls": { "ui.semanticTokens": true },
+
+  "chat.disableAIFeatures": true,
+  "chat.commandCenter.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": { "*": false },
+
+  "editor.fontSize": 18,
+  "terminal.integrated.fontSize": 16,
+  "editor.minimap.enabled": false,
+  "workbench.tips.enabled": false,
+  "git.blame.editorDecoration.enabled": false,
+  "scm.diffDecorationsGutterAction": "diff"
+}
